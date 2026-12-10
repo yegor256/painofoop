@@ -27,3 +27,4 @@ package/
 svg-inkscape/
 target/
 .claude/
+*.ffcode
